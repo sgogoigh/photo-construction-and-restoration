@@ -1,0 +1,14 @@
+temp_uploads
+working
+result_images
+working
+env_runner.ipynb
+unzip.ipynb
+person_access_token.txt
+test_photos
+.env
+.ipynb_checkpoints/
+__pycache__/
+gfpgan/weights/
+*.pth
+*.ipynb
